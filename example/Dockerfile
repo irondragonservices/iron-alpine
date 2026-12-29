@@ -1,4 +1,4 @@
-FROM ghcr.io/irondragonservices/iron-alpine:3@sha256:b7419e01bf5f686d40c4eeca857e486db6de0abd0be74f84f0eeacc4b10cdb2b
+FROM ghcr.io/irondragonservices/iron-alpine:3@sha256:96febe8fb915808ff1ed8eadcffd6f6d53022e98c754ee36b8492022f94c6086
 # mime.types is the one thing under /etc/nginx worth keeping; the packaged
 # nginx.conf is replaced by ours and the rest is state nginx cannot write to
 # anyway.
